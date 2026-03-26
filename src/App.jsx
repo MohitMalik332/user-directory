@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import UserDetail from "./pages/UserDetail";
 import './App.css'
@@ -6,12 +6,12 @@ import './App.css'
 function App() {
 
   return (
-    <BrowserRouter>
+    <Router>
       <Routes>
         <Route path="/" element={<Dashboard />} />
         <Route path="/user/:id" element={<UserDetail />} />
       </Routes>
-    </BrowserRouter>
+    </Router>
   )
 }
 
